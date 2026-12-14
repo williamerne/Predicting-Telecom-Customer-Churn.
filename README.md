@@ -47,4 +47,4 @@ score, and test retention offers with controlled experiments.
 ## Files
 - `ChurnProjectFinal.html`: full analysis notebook
 - `TechnicalReport.pdf`: written report
-- `Telecom_Customer_Churn.pptx`: presentation slides
+- `Telecom_Customer_Churn.pdf`: presentation slides
