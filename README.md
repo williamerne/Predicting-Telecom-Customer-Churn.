@@ -45,6 +45,6 @@ add billing data to calculate the revenue expected to be lost, build a combined 
 score, and test retention offers with controlled experiments.
 
 ## Files
-- `ChurnProjectFinal.ipynb`: full analysis notebook
+- `ChurnProjectFinal.html`: full analysis notebook
 - `TechnicalReport.pdf`: written report
 - `Telecom_Customer_Churn.pptx`: presentation slides
